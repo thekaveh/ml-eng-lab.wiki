@@ -8,7 +8,7 @@ dependency contracts aligned.
 This page is the entry point for the generated documentation site. The site is one of three
 documentation surfaces — repository, site, and wiki — all derived from a single canonical source
 tree under `docs/` by the pipeline in `scripts/docs/`. Section 2 below describes the surfaces;
-[the System & context view](architecture.md) draws the full picture.
+the System & context view draws the full picture.
 
 ## 1. Repository map
 
@@ -43,9 +43,9 @@ and determinism. The canonical sources are written once; every surface is a tran
 
 ## 3. Recommended reading path
 
-- [System & context view](architecture.md) for the repository context, the system diagram,
+- System & context view for the repository context, the system diagram,
   and the three-surface pipeline.
-- [Tabular classification — Iris MLP](notebooks/tabular_classification-iris-mlp-pytorch.md)
+- Tabular classification — Iris MLP
   for the exemplar comprehensive deep-dive — the canonical walk-through of one notebook end to
   end (problem, math, architecture, code, results, pitfalls, extensions).
 
