@@ -1,23 +1,53 @@
-# 1. ml-eng-lab Wiki
+# 1. Overview
 
-`ml-eng-lab` keeps its canonical documentation in the repository. A GitHub Pages site is
-configured in the maintenance branch and will become the canonical published site after its
-workflow lands on `main`.
+`ml-eng-lab` is a portfolio of self-contained machine-learning notebook experiments. Active
+experiments live under `notebooks/`; archived CodeXGLUE experiments live under
+`notebooks/archive/`; repository tooling keeps notebook execution, documentation, CI, and
+dependency contracts aligned.
 
-## 1.1. Canonical Documentation
+This page is the entry point for the generated documentation site. The site is one of three
+documentation surfaces — repository, site, and wiki — all derived from a single canonical source
+tree under `docs/` by the pipeline in `scripts/docs/`. Section 2 below describes the surfaces;
+[the System & context view](architecture.md) draws the full picture.
 
-- Repository: https://github.com/thekaveh/ml-eng-lab
-- Root README: https://github.com/thekaveh/ml-eng-lab/blob/main/README.md
-- Planned documentation site: https://thekaveh.github.io/ml-eng-lab/
+## 1. Repository map
 
-## 1.2. Repository Summary
+- `notebooks/` contains twenty-one active task directories and twenty-nine active notebooks.
+- `notebooks/archive/` contains preserved Aug-2023 CodeXGLUE summarization experiments.
+- `scripts/verify_repo.py` is the fast structural, documentation, and notebook-surface verifier.
+- `scripts/docs/` owns the three-surface documentation pipeline (manifest, transforms,
+  renderers, checker).
+- `Makefile` owns notebook execution tiers and local validation targets.
+- `docs/` holds the canonical documentation sources plus maintenance logs and findings.
+- `.github/workflows/` contains CI and documentation publishing workflows.
 
-The project is a portfolio of self-contained machine-learning notebook experiments with
-reproducible local runtimes. Active experiments live under `notebooks/`; preserved historical
-CodeXGLUE experiments live under `notebooks/archive/`.
+The root `README.md` is the day-to-day entry point for contributors — it carries the task index,
+quick-start paths, and the standard make targets. This generated site is the focused reference
+surface that sits behind the README.
 
-## 1.3. Wiki Maintenance Policy
+## 2. Documentation surfaces
 
-This wiki is a signpost to the canonical repository documentation rather than a parallel copy
-of the docs. Update the repository docs first, then keep this page aligned with the current
-project name, structure, and published documentation URL.
+The lab maintains three synchronized documentation surfaces, all derived from one canonical
+source tree so the three never drift:
+
+| Surface | Source | Rendered by | Audience |
+|---|---|---|---|
+| **Repository** | `docs/*.md` (checked in) | GitHub markdown rendering | Contributors browsing the repo |
+| **Site** | `generated/site/` | MkDocs Material (`mkdocs build`) | Public readers of the published site |
+| **Wiki** | `generated/wiki/` | GitHub wiki rendering | Readers who prefer the wiki navigation |
+
+The manifest at `docs/manifest.yaml` is the single source of truth for the hierarchy, numbering,
+and page set. `scripts/docs/build_docs.py` consumes the manifest and emits both generated
+surfaces; `scripts/docs/check_docs.py` gates CI on self-containment, completeness, placeholders,
+and determinism. The canonical sources are written once; every surface is a transform of them.
+
+## 3. Recommended reading path
+
+- [System & context view](architecture.md) for the repository context, the system diagram,
+  and the three-surface pipeline.
+- [Tabular classification — Iris MLP](notebooks/tabular_classification-iris-mlp-pytorch.md)
+  for the exemplar comprehensive deep-dive — the canonical walk-through of one notebook end to
+  end (problem, math, architecture, code, results, pitfalls, extensions).
+
+Additional notebook deep-dives will be added under `docs/notebooks/` as the manifest grows; the
+catalog above is the current page set.
