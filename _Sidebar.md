@@ -3,6 +3,11 @@
 - 1. Overview
 - 2. Architecture
   - [2.1. System & context view](2-1-System-context-view)
+- [3. Concepts](3-Concepts)
+- [4. Environment & runtimes](4-Environment-runtimes)
+- [5. Repository conventions](5-Repository-conventions)
+- [6. Dependency contracts](6-Dependency-contracts)
+- [7. The NNx library](7-The-NNx-library)
 - 8. Notebooks
   - [8.1. tabular_classification-iris-mlp-pytorch](8-1-tabular-classification-iris-mlp-pytorch)
   - [8.2. tabular_regression-diabetes-mlp-pytorch](8-2-tabular-regression-diabetes-mlp-pytorch)
