@@ -5,8 +5,12 @@
   - [2.1. System & context view](2-1-System-context-view)
 - [3. Concepts](3-Concepts)
 - [4. Environment & runtimes](4-Environment-runtimes)
+  - [4.1. JupyterHub integration](4-1-JupyterHub-integration)
+  - [4.2. VS Code remote access](4-2-VS-Code-remote-access)
+  - [4.3. Notebook infrastructure](4-3-Notebook-infrastructure)
 - [5. Repository conventions](5-Repository-conventions)
 - [6. Dependency contracts](6-Dependency-contracts)
+  - [6.1. Atlas pin-bump and service-admission runbook](6-1-Atlas-pin-bump-and-service-admission-runbook)
 - [7. The NNx library](7-The-NNx-library)
 - 8. Notebooks
   - [8.1. tabular_classification-iris-mlp-pytorch](8-1-tabular-classification-iris-mlp-pytorch)
