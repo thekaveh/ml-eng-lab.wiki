@@ -4,13 +4,15 @@
 - 2. Architecture
   - [2.1. System & context view](2-1-System-context-view)
 - [3. Concepts](3-Concepts)
-- [4. Environment & runtimes](4-Environment-runtimes)
-  - [4.1. JupyterHub integration](4-1-JupyterHub-integration)
-  - [4.2. VS Code remote access](4-2-VS-Code-remote-access)
-  - [4.3. Notebook infrastructure](4-3-Notebook-infrastructure)
+- 4. Environment & runtimes
+  - [4.1. Environment setup](4-1-Environment-setup)
+  - [4.2. JupyterHub integration](4-2-JupyterHub-integration)
+  - [4.3. VS Code remote access](4-3-VS-Code-remote-access)
+  - [4.4. Notebook infrastructure](4-4-Notebook-infrastructure)
 - [5. Repository conventions](5-Repository-conventions)
-- [6. Dependency contracts](6-Dependency-contracts)
-  - [6.1. Atlas pin-bump and service-admission runbook](6-1-Atlas-pin-bump-and-service-admission-runbook)
+- 6. Dependency contracts
+  - [6.1. Dependency ledger](6-1-Dependency-ledger)
+  - [6.2. Atlas pin-bump and service-admission runbook](6-2-Atlas-pin-bump-and-service-admission-runbook)
 - [7. The NNx library](7-The-NNx-library)
 - 8. Notebooks
   - [8.1. tabular_classification-iris-mlp-pytorch](8-1-tabular-classification-iris-mlp-pytorch)
@@ -34,3 +36,17 @@
   - [8.19. preference_alignment-toy-dpo-pytorch](8-19-preference-alignment-toy-dpo-pytorch)
   - [8.20. dim_reduction-iris-autoencoder-pytorch](8-20-dim-reduction-iris-autoencoder-pytorch)
   - [8.21. clustering-iris-kmeans-vs-ae-pytorch](8-21-clustering-iris-kmeans-vs-ae-pytorch)
+- 9. Findings
+  - [9.1. NNx findings](9-1-NNx-findings)
+  - [9.2. Atlas findings](9-2-Atlas-findings)
+- [10. Diagram provenance](10-Diagram-provenance)
+- 11. Maintenance records
+  - [11.1. Notebook reorganization design](11-1-Notebook-reorganization-design)
+  - [11.2. Notebook reorganization implementation](11-2-Notebook-reorganization-implementation)
+  - [11.3. Overnight maintenance — 2026-07-02](11-3-Overnight-maintenance-2026-07-02)
+  - [11.4. Overnight maintenance — 2026-07-04](11-4-Overnight-maintenance-2026-07-04)
+- 12. Design and implementation records
+  - [12.1. Atlas infrastructure migration design](12-1-Atlas-infrastructure-migration-design)
+  - [12.2. Atlas infrastructure migration implementation record](12-2-Atlas-infrastructure-migration-implementation-record)
+  - [12.3. Three-surface documentation remediation design](12-3-Three-surface-documentation-remediation-design)
+  - [12.4. Three-surface documentation remediation implementation record](12-4-Three-surface-documentation-remediation-implementation-record)
