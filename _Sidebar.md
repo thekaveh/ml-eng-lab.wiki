@@ -50,3 +50,5 @@
   - [12.2. Atlas infrastructure migration implementation record](12-2-Atlas-infrastructure-migration-implementation-record)
   - [12.3. Three-surface documentation remediation design](12-3-Three-surface-documentation-remediation-design)
   - [12.4. Three-surface documentation remediation implementation record](12-4-Three-surface-documentation-remediation-implementation-record)
+  - [12.5. Project opener visual remediation design](12-5-Project-opener-visual-remediation-design)
+  - [12.6. Project opener visual remediation implementation plan](12-6-Project-opener-visual-remediation-implementation-plan)
