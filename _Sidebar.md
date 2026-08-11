@@ -54,4 +54,6 @@
   - [12.6. Project opener visual remediation implementation plan](12-6-Project-opener-visual-remediation-implementation-plan)
   - [12.7. Issue 54 documentation reconciliation implementation plan](12-7-Issue-54-documentation-reconciliation-implementation-plan)
   - [12.8. Issue 55 security policy implementation plan](12-8-Issue-55-security-policy-implementation-plan)
+  - [12.9. Issue 56 complete repository test CI design](12-9-Issue-56-complete-repository-test-CI-design)
+  - [12.10. Issue 56 complete repository test CI implementation plan](12-10-Issue-56-complete-repository-test-CI-implementation-plan)
 - [13. Security policy](13-Security-policy)
