@@ -53,3 +53,5 @@
   - [12.5. Project opener visual remediation design](12-5-Project-opener-visual-remediation-design)
   - [12.6. Project opener visual remediation implementation plan](12-6-Project-opener-visual-remediation-implementation-plan)
   - [12.7. Issue 54 documentation reconciliation implementation plan](12-7-Issue-54-documentation-reconciliation-implementation-plan)
+  - [12.8. Issue 55 security policy implementation plan](12-8-Issue-55-security-policy-implementation-plan)
+- [13. Security policy](13-Security-policy)
