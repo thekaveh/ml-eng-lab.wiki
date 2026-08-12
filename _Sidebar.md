@@ -58,4 +58,6 @@
   - [12.10. Issue 56 complete repository test CI implementation plan](12-10-Issue-56-complete-repository-test-CI-implementation-plan)
   - [12.11. Issue 57 Atlas consumer policy CI design](12-11-Issue-57-Atlas-consumer-policy-CI-design)
   - [12.12. Issue 57 Atlas consumer policy CI implementation plan](12-12-Issue-57-Atlas-consumer-policy-CI-implementation-plan)
+  - [12.13. Issue 58 canonical NNx wheel contract design](12-13-Issue-58-canonical-NNx-wheel-contract-design)
+  - [12.14. Issue 58 canonical NNx wheel contract implementation plan](12-14-Issue-58-canonical-NNx-wheel-contract-implementation-plan)
 - [13. Security policy](13-Security-policy)
