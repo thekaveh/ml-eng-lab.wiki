@@ -56,4 +56,6 @@
   - [12.8. Issue 55 security policy implementation plan](12-8-Issue-55-security-policy-implementation-plan)
   - [12.9. Issue 56 complete repository test CI design](12-9-Issue-56-complete-repository-test-CI-design)
   - [12.10. Issue 56 complete repository test CI implementation plan](12-10-Issue-56-complete-repository-test-CI-implementation-plan)
+  - [12.11. Issue 57 Atlas consumer policy CI design](12-11-Issue-57-Atlas-consumer-policy-CI-design)
+  - [12.12. Issue 57 Atlas consumer policy CI implementation plan](12-12-Issue-57-Atlas-consumer-policy-CI-implementation-plan)
 - [13. Security policy](13-Security-policy)
