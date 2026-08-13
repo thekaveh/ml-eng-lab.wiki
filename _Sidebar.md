@@ -62,4 +62,6 @@
   - [12.14. Issue 58 canonical NNx wheel contract implementation plan](12-14-Issue-58-canonical-NNx-wheel-contract-implementation-plan)
   - [12.15. Issue 59 vulnerability ledger refresh design](12-15-Issue-59-vulnerability-ledger-refresh-design)
   - [12.16. Issue 59 vulnerability ledger refresh implementation plan](12-16-Issue-59-vulnerability-ledger-refresh-implementation-plan)
+  - [12.17. Issue 60 machine-readable advisory baseline design](12-17-Issue-60-machine-readable-advisory-baseline-design)
+  - [12.18. Issue 60 machine-readable advisory baseline implementation plan](12-18-Issue-60-machine-readable-advisory-baseline-implementation-plan)
 - [13. Security policy](13-Security-policy)
