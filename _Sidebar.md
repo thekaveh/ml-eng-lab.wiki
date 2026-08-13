@@ -60,4 +60,6 @@
   - [12.12. Issue 57 Atlas consumer policy CI implementation plan](12-12-Issue-57-Atlas-consumer-policy-CI-implementation-plan)
   - [12.13. Issue 58 canonical NNx wheel contract design](12-13-Issue-58-canonical-NNx-wheel-contract-design)
   - [12.14. Issue 58 canonical NNx wheel contract implementation plan](12-14-Issue-58-canonical-NNx-wheel-contract-implementation-plan)
+  - [12.15. Issue 59 vulnerability ledger refresh design](12-15-Issue-59-vulnerability-ledger-refresh-design)
+  - [12.16. Issue 59 vulnerability ledger refresh implementation plan](12-16-Issue-59-vulnerability-ledger-refresh-implementation-plan)
 - [13. Security policy](13-Security-policy)
