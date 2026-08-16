@@ -66,4 +66,6 @@
   - [12.18. Issue 60 machine-readable advisory baseline implementation plan](12-18-Issue-60-machine-readable-advisory-baseline-implementation-plan)
   - [12.19. Issue 61 NNx release review design](12-19-Issue-61-NNx-release-review-design)
   - [12.20. Issue 61 NNx release review implementation plan](12-20-Issue-61-NNx-release-review-implementation-plan)
+  - [12.21. Issue 62 coordinated Torch stack upgrade design](12-21-Issue-62-coordinated-Torch-stack-upgrade-design)
+  - [12.22. Issue 62 coordinated Torch stack upgrade implementation plan](12-22-Issue-62-coordinated-Torch-stack-upgrade-implementation-plan)
 - [13. Security policy](13-Security-policy)
