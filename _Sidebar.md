@@ -70,4 +70,6 @@
   - [12.22. Issue 62 coordinated Torch stack upgrade implementation plan](12-22-Issue-62-coordinated-Torch-stack-upgrade-implementation-plan)
   - [12.23. Issue 63 dependency locks and immutable build inputs design](12-23-Issue-63-dependency-locks-and-immutable-build-inputs-design)
   - [12.24. Issue 63 dependency locks and immutable build inputs implementation plan](12-24-Issue-63-dependency-locks-and-immutable-build-inputs-implementation-plan)
+  - [12.25. Issue 64 NLP asset integrity design](12-25-Issue-64-NLP-asset-integrity-design)
+  - [12.26. Issue 64 NLP asset integrity implementation plan](12-26-Issue-64-NLP-asset-integrity-implementation-plan)
 - [13. Security policy](13-Security-policy)
