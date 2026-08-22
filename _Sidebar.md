@@ -80,4 +80,6 @@
   - [12.32. Issue 67 Atlas required-environment contract implementation plan](12-32-Issue-67-Atlas-required-environment-contract-implementation-plan)
   - [12.33. Issue 68 NNx public-facade notebook migration design](12-33-Issue-68-NNx-public-facade-notebook-migration-design)
   - [12.34. Issue 68 NNx public-facade notebook migration implementation plan](12-34-Issue-68-NNx-public-facade-notebook-migration-implementation-plan)
+  - [12.35. Issue 71 notebook source/output freshness hashes design](12-35-Issue-71-notebook-source-output-freshness-hashes-design)
+  - [12.36. Issue 71 notebook source/output freshness hashes implementation plan](12-36-Issue-71-notebook-source-output-freshness-hashes-implementation-plan)
 - [13. Security policy](13-Security-policy)
