@@ -76,4 +76,6 @@
   - [12.28. Issue 65 Atlas pin review implementation plan](12-28-Issue-65-Atlas-pin-review-implementation-plan)
   - [12.29. Issue 66 quantization execution and CI design](12-29-Issue-66-quantization-execution-and-CI-design)
   - [12.30. Issue 66 quantization execution and CI implementation plan](12-30-Issue-66-quantization-execution-and-CI-implementation-plan)
+  - [12.31. Issue 67 Atlas required-environment contract design](12-31-Issue-67-Atlas-required-environment-contract-design)
+  - [12.32. Issue 67 Atlas required-environment contract implementation plan](12-32-Issue-67-Atlas-required-environment-contract-implementation-plan)
 - [13. Security policy](13-Security-policy)
