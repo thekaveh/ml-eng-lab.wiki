@@ -78,4 +78,6 @@
   - [12.30. Issue 66 quantization execution and CI implementation plan](12-30-Issue-66-quantization-execution-and-CI-implementation-plan)
   - [12.31. Issue 67 Atlas required-environment contract design](12-31-Issue-67-Atlas-required-environment-contract-design)
   - [12.32. Issue 67 Atlas required-environment contract implementation plan](12-32-Issue-67-Atlas-required-environment-contract-implementation-plan)
+  - [12.33. Issue 68 NNx public-facade notebook migration design](12-33-Issue-68-NNx-public-facade-notebook-migration-design)
+  - [12.34. Issue 68 NNx public-facade notebook migration implementation plan](12-34-Issue-68-NNx-public-facade-notebook-migration-implementation-plan)
 - [13. Security policy](13-Security-policy)
