@@ -72,4 +72,6 @@
   - [12.24. Issue 63 dependency locks and immutable build inputs implementation plan](12-24-Issue-63-dependency-locks-and-immutable-build-inputs-implementation-plan)
   - [12.25. Issue 64 NLP asset integrity design](12-25-Issue-64-NLP-asset-integrity-design)
   - [12.26. Issue 64 NLP asset integrity implementation plan](12-26-Issue-64-NLP-asset-integrity-implementation-plan)
+  - [12.27. Issue 65 Atlas pin review design](12-27-Issue-65-Atlas-pin-review-design)
+  - [12.28. Issue 65 Atlas pin review implementation plan](12-28-Issue-65-Atlas-pin-review-implementation-plan)
 - [13. Security policy](13-Security-policy)
