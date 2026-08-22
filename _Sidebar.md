@@ -74,4 +74,6 @@
   - [12.26. Issue 64 NLP asset integrity implementation plan](12-26-Issue-64-NLP-asset-integrity-implementation-plan)
   - [12.27. Issue 65 Atlas pin review design](12-27-Issue-65-Atlas-pin-review-design)
   - [12.28. Issue 65 Atlas pin review implementation plan](12-28-Issue-65-Atlas-pin-review-implementation-plan)
+  - [12.29. Issue 66 quantization execution and CI design](12-29-Issue-66-quantization-execution-and-CI-design)
+  - [12.30. Issue 66 quantization execution and CI implementation plan](12-30-Issue-66-quantization-execution-and-CI-implementation-plan)
 - [13. Security policy](13-Security-policy)
