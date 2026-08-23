@@ -84,4 +84,6 @@
   - [12.36. Issue 71 notebook source/output freshness hashes implementation plan](12-36-Issue-71-notebook-source-output-freshness-hashes-implementation-plan)
   - [12.37. Issue 72 NNx upstream triage design](12-37-Issue-72-NNx-upstream-triage-design)
   - [12.38. Issue 72 NNx upstream triage implementation plan](12-38-Issue-72-NNx-upstream-triage-implementation-plan)
+  - [12.39. Issue 73 repository verifier decomposition design](12-39-Issue-73-repository-verifier-decomposition-design)
+  - [12.40. Issue 73 repository verifier decomposition implementation plan](12-40-Issue-73-repository-verifier-decomposition-implementation-plan)
 - [13. Security policy](13-Security-policy)
