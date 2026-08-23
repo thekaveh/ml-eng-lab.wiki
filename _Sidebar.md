@@ -82,4 +82,6 @@
   - [12.34. Issue 68 NNx public-facade notebook migration implementation plan](12-34-Issue-68-NNx-public-facade-notebook-migration-implementation-plan)
   - [12.35. Issue 71 notebook source/output freshness hashes design](12-35-Issue-71-notebook-source-output-freshness-hashes-design)
   - [12.36. Issue 71 notebook source/output freshness hashes implementation plan](12-36-Issue-71-notebook-source-output-freshness-hashes-implementation-plan)
+  - [12.37. Issue 72 NNx upstream triage design](12-37-Issue-72-NNx-upstream-triage-design)
+  - [12.38. Issue 72 NNx upstream triage implementation plan](12-38-Issue-72-NNx-upstream-triage-implementation-plan)
 - [13. Security policy](13-Security-policy)
