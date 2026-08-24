@@ -86,4 +86,5 @@
   - [12.38. Issue 72 NNx upstream triage implementation plan](12-38-Issue-72-NNx-upstream-triage-implementation-plan)
   - [12.39. Issue 73 repository verifier decomposition design](12-39-Issue-73-repository-verifier-decomposition-design)
   - [12.40. Issue 73 repository verifier decomposition implementation plan](12-40-Issue-73-repository-verifier-decomposition-implementation-plan)
+  - [12.41. Three-surface audit remediation implementation plan](12-41-Three-surface-audit-remediation-implementation-plan)
 - [13. Security policy](13-Security-policy)
