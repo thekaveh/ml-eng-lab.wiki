@@ -306,5 +306,5 @@ budget-confounded* (the magnitude is not pure distillation). Both are honest.
   same-architecture self-distillation result. Hinton et al., 2015, *Distilling the Knowledge in a
   Neural Network* (arXiv:1503.02531) — the original distillation framework with the temperature
   formulation. See also the task `README.md`
-  for the in-repo contract summary and `docs/env-setup.md` §4.1.6 for the Tier-A
+  for the in-repo contract summary and [`docs/env-setup.md`](4-1-Environment-setup) §4.1.6 for the Tier-A
   execution path.

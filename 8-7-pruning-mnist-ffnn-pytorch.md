@@ -287,4 +287,4 @@ shape — flat through mid-sparsity, cliff past ~0.8.
   *Accelerating Sparse Deep Neural Networks* — the 2:4 semi-structured formulation backed by
   NVIDIA's `SparseSemiStructuredTensor`. See also the task
   `README.md` for the in-repo contract
-  summary and `docs/env-setup.md` §4.1.6 for the Tier-A execution path.
+  summary and [`docs/env-setup.md`](4-1-Environment-setup) §4.1.6 for the Tier-A execution path.

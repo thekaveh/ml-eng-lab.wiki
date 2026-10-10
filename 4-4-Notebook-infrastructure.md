@@ -39,7 +39,7 @@ not prove that the service is enabled or healthy. Admission also requires a
 central consumer source, successful doctor validation, and a targeted Atlas
 JupyterHub smoke. Do not copy artifacts from Atlas volumes into the repository
 unless a task explicitly documents that policy. The full admission sequence is
-atlas-pin-bump-runbook.md.
+[atlas-pin-bump-runbook.md](6-2-Atlas-pin-bump-and-service-admission-runbook).
 
 ## 4.4.1 Active task contracts
 
@@ -82,4 +82,4 @@ targets therefore keep execution and source-freshness evidence together without 
 notebooks for smoke runs. Stamp and clear modes validate the raw nbformat-4 schema without
 normalizing or coercing the parsed JSON. The exact marker algorithm, clear-mode CLI, E8 scope, and
 repair command are canonicalized in
-[the conventions](conventions.md#524-notebook-output-freshness).
+[the conventions](5-Repository-conventions#524-notebook-output-freshness).

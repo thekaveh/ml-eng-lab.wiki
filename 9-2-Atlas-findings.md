@@ -21,8 +21,8 @@ Status: documented with live probe evidence on 2026-07-30.
 Atlas JupyterHub is a distinct runtime and is not Issue #62 acceptance evidence. Issue #62
 qualifies the repository Torch 2.11 CPU stack; Issue #65 completed the retained Atlas runtime
 review, and Issue #66 separately requires full quantization execution in both environments. See
-dependency-contracts.md and
-atlas-pin-bump-runbook.md before changing either side of that boundary.
+[dependency-contracts.md](6-1-Dependency-ledger) and
+[atlas-pin-bump-runbook.md](6-2-Atlas-pin-bump-and-service-admission-runbook) before changing either side of that boundary.
 
 Issue #62 did not upgrade Atlas. The host-native Ollama boundary is unchanged, and no
 containerized Ollama service is added.

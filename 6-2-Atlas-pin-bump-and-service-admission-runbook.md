@@ -45,7 +45,7 @@ Current reviewed Atlas pin: `41ba856f7cd35f0b559d6875e08443eac3e98a98`.
 1. Fetch and detach `infra/` at the exact reviewed commit; never make a consumer-local commit in
    the submodule.
 2. Update `infra` as a gitlink in the parent repository and update the exact SHA in
-   dependency-contracts.md.
+   [dependency-contracts.md](6-1-Dependency-ledger).
 3. Re-run the non-live gates before Docker work:
 
    ```bash
@@ -81,7 +81,7 @@ Current reviewed Atlas pin: `41ba856f7cd35f0b559d6875e08443eac3e98a98`.
 4. Run `make atlas-connect` from an interactive terminal and use its token-bearing URL to execute a
    cheap cell from local VS Code against the remote kernel. Do not expose the URL in a command log.
 5. Record observed package changes, supported notebook imports, and any manual-only exceptions in
-   dependency-contracts.md. Successful imports do not replace a
+   [dependency-contracts.md](6-1-Dependency-ledger). Successful imports do not replace a
    notebook smoke.
 6. Stop normally with `make atlas-down`; reserve `COLD=1 make atlas-down` for an intentional,
    destructive volume reset. Verify `git -C infra status --short` remains clean.

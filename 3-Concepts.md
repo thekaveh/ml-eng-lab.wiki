@@ -6,11 +6,11 @@ per-task deep-dive (under `notebooks/`) assumes this vocabulary and reports agai
 this page collects them in one place so the deep-dives can focus on what is *task-specific* (the
 architecture, the data pipeline, the loss head) rather than re-deriving softmax or ARI from
 scratch each time. The three smallest, cleanest reference points are the Iris MLP
-(notebooks/tabular_classification-iris-mlp-pytorch.md),
+([notebooks/tabular_classification-iris-mlp-pytorch.md](8-1-tabular-classification-iris-mlp-pytorch)),
 the MNIST FFNN sweep
-(notebooks/image_classification-mnist-ffnn-pytorch.md),
+([notebooks/image_classification-mnist-ffnn-pytorch.md](8-4-image-classification-mnist-ffnn-pytorch)),
 and the TinyShakespeare transformer
-(notebooks/text_generation-tinyshakespeare-transformer-pytorch.md).
+([notebooks/text_generation-tinyshakespeare-transformer-pytorch.md](8-16-text-generation-tinyshakespeare-transformer-pytorch)).
 
 ## 3.1 Training & optimization
 

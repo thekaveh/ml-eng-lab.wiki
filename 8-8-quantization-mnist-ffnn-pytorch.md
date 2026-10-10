@@ -317,6 +317,6 @@ and accelerator hardware.
   straight-through estimator. The `torchao` library documentation covers the `8da4w` recipe
   (`Int8DynActInt4WeightLinear`) and the `Int8WeightOnlyConfig` PTQ path. See also the task
   `README.md` §4 and
-  `docs/env-setup.md` §4.1.6 for the Tier B execution path and the torch/torchao
+  [`docs/env-setup.md`](4-1-Environment-setup) §4.1.6 for the Tier B execution path and the torch/torchao
   pin rationale, issue #10 for the historical
   reclassification, and Issue #66 for the restored automated contract.

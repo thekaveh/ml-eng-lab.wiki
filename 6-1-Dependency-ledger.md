@@ -247,7 +247,7 @@ Aliases identify re-keyed records; an alias is not an additional vulnerability.
 
 This manually reviewed ledger is the canonical record for the
 [current accepted-advisories snapshot](#6112-current-issue-63-locked-four-surface-audit). The repository's
-security policy describes how new advisory uncertainty is triaged.
+[security policy](13-Security-policy) describes how new advisory uncertainty is triaged.
 `security/accepted-advisories.json` is the policy artifact. `make audit-advisories` runs all four
 audit surfaces without suppression: combined runtime, Torch, documentation, and the parent-owned
 Atlas contract. New primary advisory IDs and accepted-version drift fail the gate. A disappeared
@@ -460,7 +460,7 @@ Consumer configuration remains deliberately outside `infra/`:
 `atlas.consumer.yml`, `atlas.env.user.example`, and
 `compose/ml-eng-lab-atlas.yml` define the track, native-source policy, and
 mount. Pin changes follow
-atlas-pin-bump-runbook.md.
+[atlas-pin-bump-runbook.md](6-2-Atlas-pin-bump-and-service-admission-runbook).
 
 ## 6.1.8 Atlas Jupyter Runtime Evidence
 

@@ -11,7 +11,7 @@ the measured results, and catalogues the pitfalls and extensions.
 The notebook is **Tier-A** — a full run completes in well under five minutes on
 CPU and is re-executed end-to-end in CI on every pull request. It is the
 intentionally standalone sibling of
-`image_classification-mnist-ffnn-pytorch.md`:
+[`image_classification-mnist-ffnn-pytorch.md`](8-4-image-classification-mnist-ffnn-pytorch):
 same task, same dataset, but the NumPy variant exists to make the building blocks
 visible rather than to push accuracy. The `nnx` library is deliberately **not**
 imported here.
@@ -366,7 +366,7 @@ job of the PyTorch sibling.
 
 ## 8.3.8 Extensions & references
 
-- **Compare against the PyTorch sibling — `image_classification-mnist-ffnn-pytorch.md`.**
+- **Compare against the PyTorch sibling — [`image_classification-mnist-ffnn-pytorch.md`](8-4-image-classification-mnist-ffnn-pytorch).**
   Same task and dataset, but the sibling runs an 18-run architecture sweep
   through the `nnx` toolkit, normalizes inputs (`mean=0.1307, std=0.3081`),
   uses Adam + a ReduceLROnPlateau scheduler, and reaches a ~1.6% validation

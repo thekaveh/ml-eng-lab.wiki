@@ -13,7 +13,7 @@ epochs]` sweep takes roughly seventeen minutes on macOS and over ninety on the
 Linux GitHub runner, so CI runs it only on the weekly schedule (and on
 `workflow_dispatch` and `tier-b-smoke`-labeled PRs). The call-shape contract is
 pinned separately by a fast pytest that runs on every PR. It is the PyTorch
-counterpart to `image_classification-mnist-ffnn-numpy.md`:
+counterpart to [`image_classification-mnist-ffnn-numpy.md`](8-3-image-classification-mnist-ffnn-numpy):
 same task and dataset, but this variant exists to demonstrate how the `nnx`
 library composes a clean training-and-evaluation pipeline around a model sweep.
 
@@ -398,7 +398,7 @@ framework buys.
 
 ## 8.4.8 Extensions & references
 
-- **Compare against the from-scratch NumPy sibling — `image_classification-mnist-ffnn-numpy.md`.**
+- **Compare against the from-scratch NumPy sibling — [`image_classification-mnist-ffnn-numpy.md`](8-3-image-classification-mnist-ffnn-numpy).**
   Same task and dataset with no framework, no autograd, no normalization, and
   vanilla SGD. The side-by-side is the cleanest illustration of what `nnx`
   provides (optimizer, scheduler, sweep, serialization, viz) versus what the

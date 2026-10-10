@@ -5,10 +5,10 @@ organized, how its notebooks are kept runnable, which gates a change must pass,
 and how commits and documentation flow. It expands README §7 and
 `CONTRIBUTING.md` into a single self-contained reference; the two root files
 remain the quick-start summaries, this page is the durable detail. For
-environment-specific runtime paths see env-setup.md; for the
+environment-specific runtime paths see [env-setup.md](4-1-Environment-setup); for the
 dependency ledger behind the pins referenced here see
-dependency-contracts.md; for the system view of the
-documentation pipeline see architecture.md.
+[dependency-contracts.md](6-1-Dependency-ledger); for the system view of the
+documentation pipeline see [architecture.md](2-1-System-context-view).
 
 ## 5.1 Task-folder layout & naming
 
@@ -32,7 +32,7 @@ The layout rules that follow from this:
   explicitly forbidden — the task name itself carries the family.
 - **No local shared-code directory.** Shared library code lives in the
   `thekaveh-nnx` package installed from PyPI (see §5.5 of the README and
-  dependency-contracts.md §6.1.6). A former in-repo
+  [dependency-contracts.md](6-1-Dependency-ledger) §6.1.6). A former in-repo
   `common/` was removed during the 2026-06-14 PyPI migration;
   `scripts/verify_repo.py` enforces its absence via the `S7.forbidden_toplevel`
   structure check. Notebooks import supported symbols through the public facade,
@@ -235,7 +235,7 @@ workload.
 includes the lock policy, source inputs, and committed locks. `pytest-nnx-surface` is the focused
 diagnostic NNx/PyPI compatibility and Ruff signal. Both jobs validate the canonical released wheel
 with `make verify-nnx-install`; editable results are development-surface evidence only (see
-dependency-contracts.md §6).
+[dependency-contracts.md](6-1-Dependency-ledger) §6).
 
 ### 5.3.3 Atlas consumer policy — `make test-atlas-consumer`
 
@@ -342,8 +342,8 @@ derived surfaces. Canonical sources are the only documentation files a human edi
   pages such as `SECURITY.md`, the hand-authored files under `docs/`, and the
   per-task notebook READMEs. `docs/manifest.yaml` indexes every page projected
   into the site and wiki, including root governance pages. This is where content
-  is written and reviewed. This page, architecture.md,
-  env-setup.md, dependency-contracts.md,
+  is written and reviewed. This page, [architecture.md](2-1-System-context-view),
+  [env-setup.md](4-1-Environment-setup), [dependency-contracts.md](6-1-Dependency-ledger),
   and the other `docs/*.md` files all live in the canonical source set.
 - **Generated MkDocs site** — `python -m scripts.docs.build_docs --site` renders the
   manifest into a site input under `generated/`, then `mkdocs build --strict`
@@ -374,3 +374,45 @@ The documentation gate (§5.3) enforces self-containment (every generated page
 must resolve its assets without leaving the site), completeness (manifest ↔
 source agreement), and the absence of placeholder text — so the three-surface
 pipeline stays in sync without manual reconciliation.
+
+## 5.6 Repository layout
+
+```
+ml-eng-lab/
+├── README.md                                  (project entry point)
+├── CONTRIBUTING.md                            (workflow + conventions)
+├── SECURITY.md                                (private reporting + support policy)
+├── CHANGELOG.md                               (release notes)
+├── Makefile                                   (papermill tier targets)
+├── security/                                  (accepted-advisory policy)
+├── docs/                                      (env/runtime docs, dependency contracts, findings, maintenance log)
+├── requirements.txt + torch-*.txt + pyg-extension-audit-requirements.txt (runtime pins plus audit projections; thekaveh-nnx[lm]==0.2.0)
+├── infra/                                     (Atlas git submodule; pinned infrastructure)
+├── atlas.consumer.yml                         (ml-eng Atlas consumer contract)
+├── compose/                                   (parent-owned Atlas compose overlays)
+├── scripts/                                   (Atlas lifecycle, verifier, notebook edit/import helpers)
+├── tests/                                     (pytest: nnx_surface contract + verifier + helpers)
+└── notebooks/                                 (21 active task folders plus notebooks/archive/)
+```
+
+See Changelog for release history; per-task folders are linked from the root README active catalog, and secondary docs are linked from the documentation navigation.
+
+
+## 5.7 Roadmap
+
+The `tabular_classification-iris-mlp-pytorch` task added in 2026-05-28 seeds the `tabular_classification-titanic-xgboost-sklearn` roadmap entry below.
+
+Future tasks planned (each will become a new `notebooks/<task>/` directory):
+
+- [ ] `image_classification-cifar10-resnet-pytorch`
+- [ ] `tabular_classification-titanic-xgboost-sklearn`
+- [ ] `text_classification-imdb-distilbert-hf` — distinct from the shipped `notebooks/text_classification-agnews-spacy-mlp-pytorch/` (pre-transformer baseline); this entry is specifically the DistilBERT fine-tune / PEFT continuation.
+- [ ] `link_prediction-citation-graphsage-pyg` — distinct from the shipped `notebooks/link_prediction-karate-graphsage-pyg/` (small-graph smoke); this entry is on a real citation network.
+- [ ] `time_series_forecasting-electricity-tft-pytorch`
+- [ ] `anomaly_detection-creditcard-autoencoder-pytorch`
+- [ ] `recommendation-movielens-mf-pytorch`
+- [ ] `generative-mnist-vae-pytorch` — distinct from the shipped `notebooks/diffusion-mnist-ddpm-pytorch/`; VAEs and diffusion are different generative families.
+- [ ] `reinforcement_learning-cartpole-dqn-pytorch`
+- [x] `diffusion-mnist-ddpm-pytorch` — shipped 2026-05-29 in PR #4.
+
+Adding a new task: see the "Adding a new task folder" section in CONTRIBUTING.md.

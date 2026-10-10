@@ -23,7 +23,7 @@ make atlas-connect
 Use the connection URL that the last command prints in the VS Code Jupyter server selector. The
 URL contains a credential. It must stay out of the repository, tickets, and docs. Reconnect after
 Atlas or JupyterHub restarts rather than assuming that a saved token is still valid.
-See vscode-remote-access.md for the exact editor flow.
+See [vscode-remote-access.md](4-3-VS-Code-remote-access) for the exact editor flow.
 
 ## 4.2.2 Consumer contract and ownership
 
@@ -41,7 +41,7 @@ See vscode-remote-access.md for the exact editor flow.
 Do not patch `infra/`, generated Atlas configuration, or Atlas service definitions from this
 repository. Consumer behavior belongs in the files above; changes to Atlas itself belong in the
 upstream project. The exact gitlink and bump procedure are recorded in
-atlas-pin-bump-runbook.md.
+[atlas-pin-bump-runbook.md](6-2-Atlas-pin-bump-and-service-admission-runbook).
 
 ## 4.2.3 Native AI-service policy
 
@@ -64,7 +64,7 @@ documentation. Automatic and containerized ComfyUI sources are rejected.
 
 ## 4.2.4 Artifact and workspace behavior
 
-The notebook-contract table in notebook-infrastructure.md is
+The notebook-contract table in [notebook-infrastructure.md](4-4-Notebook-infrastructure) is
 authoritative per task. The normal remote workflow stores runtime artifacts on the Atlas Jupyter
 volume; task source remains local and version controlled. The NumPy MNIST task is explicitly
 `mounted-workspace` / `mounted-required`, so use Browser JupyterLab or VS Code attached to the

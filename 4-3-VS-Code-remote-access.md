@@ -37,7 +37,7 @@ guarantee that working directory. Most task contracts use a remote workspace and
 artifacts on the Atlas Jupyter volume. The NumPy MNIST task's `mounted-workspace` mode needs its
 mounted checkout for sibling modules and ignored task-local artifacts, so run it through Browser
 JupyterLab or VS Code attached to the JupyterHub container. The per-task policy is documented in
-notebook-infrastructure.md.
+[notebook-infrastructure.md](4-4-Notebook-infrastructure).
 
 Select the remote kernel after opening the local file, rather than opening the same path twice in
 both host and browser clients. It prevents accidental disagreement about which copy owns notebook

@@ -301,4 +301,4 @@ real effect, not a bug). Extending the budget is the first item in §8.5.8.
   (arXiv:1511.05641) — the original function-preserving construction. The `nnx` surgery primitives
   implement Net2WiderNet (§3.1) and Net2DeeperNet (§3.2) of that paper; see also the task
   `README.md` for the in-repo
-  contract summary and `docs/env-setup.md` §4.1.6 for the Tier-A execution path.
+  contract summary and [`docs/env-setup.md`](4-1-Environment-setup) §4.1.6 for the Tier-A execution path.

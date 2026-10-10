@@ -13,7 +13,7 @@ the consumer configuration that connects it to external runtimes and dependencie
 | `develop` and feature branches | Pre-release work; reports are welcome when the issue could reach `main` |
 
 Security changes follow the repository's normal feature → `develop` → `main` workflow described
-in the [repository conventions](5-Repository-conventions.md). A report does not create a promise to support
+in the [repository conventions](5-Repository-conventions). A report does not create a promise to support
 an older environment, dependency set, tag, or commit.
 
 ## 13.2 Report a vulnerability privately
@@ -65,7 +65,7 @@ NNx and Atlas are upstream projects. Report a vulnerability that exists only in 
 project through that project's private security route. Report it here as well when ml-eng-lab's
 pin, consumer configuration, mount, wrapper, notebook, or documented workflow makes the issue
 reachable or changes its impact. Atlas ownership and admission rules are defined by the
-[Atlas pin-bump and service-admission runbook](6-2-Atlas-pin-bump-and-service-admission-runbook.md).
+[Atlas pin-bump and service-admission runbook](6-2-Atlas-pin-bump-and-service-admission-runbook).
 
 ## 13.6 Dependency advisories
 
@@ -73,7 +73,7 @@ Issue #62 audits four logical surfaces through six physical commands. Resolver a
 
 Dependency reports are triaged against the exact version and execution surface that ml-eng-lab
 actually consumes. `security/accepted-advisories.json` is the reviewed policy artifact, and the
-[dependency contract ledger](6-1-Dependency-ledger.md) supplies its current Markdown evidence,
+[dependency contract ledger](6-1-Dependency-ledger) supplies its current Markdown evidence,
 local/CI Torch-stack context, Atlas boundary, and coordinated-upgrade criteria. The unsuppressed
 four-surface `make audit-advisories` comparison fails on new primary IDs and accepted-version
 drift; a disappeared accepted ID is reconciliation evidence, not proof of remediation. Review a
@@ -118,10 +118,10 @@ the visible file or commit alone does not invalidate the credential.
 Atlas JupyterHub can execute against a mounted checkout and persistent runtime volumes. That access
 means code in the remote kernel may read or modify mounted project data; the container, bind mount,
 and Jupyter volume are operational boundaries, not trust boundaries. Follow the
-[JupyterHub integration guide](4-2-JupyterHub-integration.md) and use the least privilege and
+[JupyterHub integration guide](4-2-JupyterHub-integration) and use the least privilege and
 smallest mount appropriate to the task. The same caution applies to local Docker and Codespaces.
 
 For this consumer, Ollama must be host-native. Optional ComfyUI, if a future task admits it, must
 also use a reviewed host-native source. Never start either service containerized for ml-eng-lab.
 Service availability in Atlas does not authorize notebook use; admission remains explicit in the
-[Atlas runbook](6-2-Atlas-pin-bump-and-service-admission-runbook.md).
+[Atlas runbook](6-2-Atlas-pin-bump-and-service-admission-runbook).
